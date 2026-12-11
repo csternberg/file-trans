@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.*_trans_cache.json
+.*_trans_cache.tmp
+*.jsonl
+backup/

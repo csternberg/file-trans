@@ -1,0 +1,3 @@
+deep-translator
+unidecode
+transliterate  # only needed for -i ru (offline fallback)
