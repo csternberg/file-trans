@@ -170,6 +170,10 @@ file-trans -u test.jsonl               # undo restores the original names
 - Logs and cache files contain your file names (logs also full paths). Check them before sharing.
 - Free translation endpoints are rate-limited and can block a connection for a while; the tool backs off and falls back to MyMemory, and the heartbeat shows what it is waiting for.
 
+## Disclaimer
+
+Translations are made by machine and can be wrong, misleading or offensive. The authors take no responsibility for faulty translations, or for any consequences of them, including misnamed, hard-to-find or broken files and folders. Check the dry run before renaming, and use `-l` so you can undo. You use this tool at your own risk.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
